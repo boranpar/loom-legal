@@ -11,6 +11,7 @@ A journal that changes with you.
 
 - [Privacy Policy](./privacy)
 - [Support](./support)
+- [Terms of Use](./terms)
 
 ---
 
